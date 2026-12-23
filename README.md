@@ -9,7 +9,7 @@
 </p>
 -->
 <p>
-I am a Software Engineer with 10+ years of experience designing and developing scalable enterprise applications. My core expertise is in Java, complemented by extensive experience with Spring Boot and Spring Cloud for building microservices and cloud-native applications. On the frontend and JavaScript ecosystem, I have hands-on experience with Node.js and React.js, enabling me to deliver end-to-end solutions. I also enjoy exploring Python and Go to continuously expand my skill set and embrace emerging technologies.
+I am a Software Engineer with 11+ years of experience designing and developing scalable enterprise applications. My core expertise is in Java, complemented by extensive experience with Spring Boot and Spring Cloud for building microservices and cloud-native applications. On the frontend and JavaScript ecosystem, I have hands-on experience with Node.js and React.js, enabling me to deliver end-to-end solutions. I also enjoy exploring Python and Go, sneaking into AI & MCP.
 </p>  
 </i> 
 <br>
